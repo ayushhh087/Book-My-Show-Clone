@@ -5,21 +5,18 @@
   <groupId>com.bookmyshow</groupId>
   <artifactId>bookmyshow-clone</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  <packaging>pom</packaging>
-
-  <name>bookmyshow-clone</name>
+  <packaging>pom</packaging> <name>bookmyshow-clone</name>
   <url>http://maven.apache.org</url>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
 
-  <dependencies>
-    <dependency>
-      <groupId>junit</groupId>
-      <artifactId>junit</artifactId>
-      <version>3.8.1</version>
-      <scope>test</scope>
-    </dependency>
-  </dependencies>
-</project>
+  <modules>
+    <module>api-gateway</module>
+    <module>service-registry</module>
+    <module>User-Service</module>
+    <module>Payment-Service</module>
+    <module>Notification-Service</module>
+    </modules>
+  </project>
